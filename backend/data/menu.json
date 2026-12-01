@@ -1,0 +1,352 @@
+{
+  "categories": [
+    "All",
+    "Hot Drinks",
+    "Cold Drinks",
+    "Desserts",
+    "Breakfast",
+    "Meals & Snacks"
+  ],
+  "items": [
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "price": 2.5,
+      "category": "Hot Drinks",
+      "type": "Double-shot coffee",
+      "note": "House pull: cacao, caramel, bright finish",
+      "description": "A focused double shot from our house espresso blend. It opens with cacao and caramel, then finishes clean and bright.",
+      "photo": "assets/menu/espresso.jpg"
+    },
+    {
+      "id": "cappuccino",
+      "name": "Cappuccino",
+      "price": 3.5,
+      "category": "Hot Drinks",
+      "type": "Espresso with microfoam",
+      "note": "Short, velvety, with a cinnamon hush",
+      "description": "Our espresso softened with finely textured milk and a quiet layer of velvety foam. A classic made for a slower morning.",
+      "photo": "assets/menu/cappuccino.jpg"
+    },
+    {
+      "id": "cafe-latte",
+      "name": "Café Latte",
+      "price": 3.75,
+      "category": "Hot Drinks",
+      "type": "Milk coffee",
+      "note": "Silky milk folded into our morning roast",
+      "description": "A generous glass of house espresso and silky steamed milk. Gentle, balanced, and easy to keep beside a good book.",
+      "photo": "assets/menu/cafe-latte.jpg"
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "price": 3.0,
+      "category": "Hot Drinks",
+      "type": "Long black coffee",
+      "note": "A long, clean cup for lingering over",
+      "description": "Our double espresso opened with hot water for a clear, full-bodied cup with room to notice every note.",
+      "photo": "assets/menu/americano.jpg"
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot Chocolate",
+      "price": 3.25,
+      "category": "Hot Drinks",
+      "type": "Cocoa drink",
+      "note": "Dark cocoa, steamed milk, tiny pinch of salt",
+      "description": "Deep dark cocoa melted into steamed milk and finished with just enough salt to make the chocolate sing.",
+      "photo": "assets/menu/hot-chocolate.jpg"
+    },
+    {
+      "id": "turkish-coffee",
+      "name": "Turkish Coffee",
+      "price": 3.0,
+      "category": "Hot Drinks",
+      "type": "Cardamom coffee",
+      "note": "Slow-simmered with cardamom and patience",
+      "description": "Finely ground coffee, gently simmered in the traditional way with a delicate cardamom warmth.",
+      "photo": "assets/menu/turkish-coffee.jpg"
+    },
+    {
+      "id": "tea",
+      "name": "Tea",
+      "price": 2.5,
+      "category": "Hot Drinks",
+      "type": "Loose-leaf tea",
+      "note": "Loose leaf steeped in its own good time",
+      "description": "A quiet pot of loose-leaf tea, steeped to order and served with a fresh citrus note when the day calls for it.",
+      "photo": "assets/menu/tea.jpg"
+    },
+    {
+      "id": "iced-coffee",
+      "name": "Iced Coffee",
+      "price": 4.0,
+      "category": "Cold Drinks",
+      "type": "Cold-brewed coffee",
+      "note": "Slow-brewed overnight, poured over hard ice",
+      "description": "Coffee steeped slowly overnight, poured over large ice for a smooth, dark, refreshingly straightforward cup.",
+      "photo": "assets/menu/iced-coffee.jpg"
+    },
+    {
+      "id": "iced-latte",
+      "name": "Iced Latte",
+      "price": 4.5,
+      "category": "Cold Drinks",
+      "type": "Iced milk coffee",
+      "note": "Cold espresso, creamy milk, no rush",
+      "description": "Cold espresso and creamy milk over ice, poured in layers and made for the brighter part of the day.",
+      "photo": "assets/menu/iced-latte.jpg"
+    },
+    {
+      "id": "iced-mocha",
+      "name": "Iced Mocha",
+      "price": 4.75,
+      "category": "Cold Drinks",
+      "type": "Chocolate iced coffee",
+      "note": "Cocoa, coffee, cold milk, a sweet edge",
+      "description": "A chilled meeting of dark cocoa, house espresso, milk, and ice—softly sweet but still properly coffee-led.",
+      "photo": "assets/menu/iced-mocha.jpg"
+    },
+    {
+      "id": "orange-juice",
+      "name": "Fresh Orange Juice",
+      "price": 3.5,
+      "category": "Cold Drinks",
+      "type": "Fresh-pressed juice",
+      "note": "Pressed at the counter, bright and tart",
+      "description": "Fresh oranges pressed at the counter for a bright, tart glass that tastes like the first clear hour of the day.",
+      "photo": "assets/menu/orange-juice.jpg"
+    },
+    {
+      "id": "lemon-mint",
+      "name": "Lemon Mint",
+      "price": 3.75,
+      "category": "Cold Drinks",
+      "type": "Citrus cooler",
+      "note": "Crushed mint, sharp lemon, summer glass",
+      "description": "Lemon, crushed mint, ice, and a little sparkle. The coldest, greenest thing on our counter.",
+      "photo": "assets/menu/lemon-mint.jpg"
+    },
+    {
+      "id": "strawberry-smoothie",
+      "name": "Strawberry Smoothie",
+      "price": 4.75,
+      "category": "Cold Drinks",
+      "type": "Fruit smoothie",
+      "note": "Ripe berry, yogurt, and a soft pink pour",
+      "description": "Ripe strawberries blended with yogurt for a smooth, gentle, berry-forward glass.",
+      "photo": "assets/menu/strawberry-smoothie.jpg"
+    },
+    {
+      "id": "mango-smoothie",
+      "name": "Mango Smoothie",
+      "price": 4.75,
+      "category": "Cold Drinks",
+      "type": "Tropical fruit smoothie",
+      "note": "Mango, banana, a spoonful of sunshine",
+      "description": "Mango and banana blended into a sunny, thick smoothie that holds its own at the breakfast table.",
+      "photo": "assets/menu/mango-smoothie.jpg"
+    },
+    {
+      "id": "milkshake",
+      "name": "Milkshake",
+      "price": 4.5,
+      "category": "Cold Drinks",
+      "type": "Classic milkshake",
+      "note": "Vanilla ice cream, properly old-school",
+      "description": "Vanilla ice cream, cold milk, and an old-school blend until creamy. No complicated story needed.",
+      "photo": "assets/menu/milkshake.jpg"
+    },
+    {
+      "id": "chocolate-cake",
+      "name": "Chocolate Cake",
+      "price": 5.0,
+      "category": "Desserts",
+      "type": "Layer cake",
+      "note": "Black cocoa crumb, glossy ganache edge",
+      "description": "A single generous slice of dark chocolate layer cake with a soft cocoa crumb and a glossy ganache edge.",
+      "photo": "assets/menu/chocolate-cake.jpg"
+    },
+    {
+      "id": "cheesecake",
+      "name": "Cheesecake",
+      "price": 5.5,
+      "category": "Desserts",
+      "type": "Baked cheesecake",
+      "note": "Vanilla bean, berry spoonful, buttery base",
+      "description": "Baked vanilla-bean cheesecake with a buttery base and a bright spoonful of seasonal berry compote.",
+      "photo": "assets/menu/cheesecake.jpg"
+    },
+    {
+      "id": "tiramisu",
+      "name": "Tiramisu",
+      "price": 5.75,
+      "category": "Desserts",
+      "type": "Coffee dessert",
+      "note": "Espresso-soaked layers, cocoa-dusted top",
+      "description": "Espresso-soaked layers of mascarpone and sponge, finished with a proper veil of cocoa.",
+      "photo": "assets/menu/tiramisu.jpg"
+    },
+    {
+      "id": "brownie",
+      "name": "Brownie",
+      "price": 4.0,
+      "category": "Desserts",
+      "type": "Chocolate brownie",
+      "note": "Fudgy centre, crackled cap, warm if asked",
+      "description": "A dense, fudgy chocolate brownie with a crackled top. Ask for it warmed if you are staying a little longer.",
+      "photo": "assets/menu/brownie.jpg"
+    },
+    {
+      "id": "apple-pie",
+      "name": "Apple Pie",
+      "price": 4.5,
+      "category": "Desserts",
+      "type": "Fruit pie",
+      "note": "Cinnamon apple, flaky lid, fork required",
+      "description": "Tender cinnamon apples under a flaky lid—the kind of pie that insists on a fork and a little time.",
+      "photo": "assets/menu/apple-pie.jpg"
+    },
+    {
+      "id": "pancakes",
+      "name": "Pancakes",
+      "price": 6.5,
+      "category": "Desserts",
+      "type": "Sweet breakfast plate",
+      "note": "Fluffy stack, berry tumble, maple butter",
+      "description": "A warm stack of fluffy pancakes with berries and maple butter pooling just enough at the edge.",
+      "photo": "assets/menu/pancakes.jpg"
+    },
+    {
+      "id": "waffles",
+      "name": "Waffles",
+      "price": 6.0,
+      "category": "Desserts",
+      "type": "Belgian-style waffle",
+      "note": "Crisp edges, warm centre, maple-ready",
+      "description": "Golden waffles with crisp edges, a tender centre, and the kind of pockets that deserve a drizzle of maple.",
+      "photo": "assets/menu/waffles.jpg"
+    },
+    {
+      "id": "ice-cream",
+      "name": "Ice Cream",
+      "price": 4.5,
+      "category": "Desserts",
+      "type": "Three-scoop bowl",
+      "note": "Three scoops, ask about today’s flavours",
+      "description": "Three scoops of today’s flavours in a small bowl. Ask the counter what is especially good right now.",
+      "photo": "assets/menu/ice-cream.jpg"
+    },
+    {
+      "id": "classic-breakfast",
+      "name": "Classic Breakfast",
+      "price": 7.0,
+      "category": "Breakfast",
+      "type": "All-day breakfast",
+      "note": "Soft eggs, toast, greens, our own jam",
+      "description": "Soft eggs, toast, greens, and our own jam—everything a proper café breakfast needs and nothing it does not.",
+      "photo": "assets/menu/classic-breakfast.jpg"
+    },
+    {
+      "id": "pancake-breakfast",
+      "name": "Pancake Breakfast",
+      "price": 6.5,
+      "category": "Breakfast",
+      "type": "Sweet breakfast",
+      "note": "Fluffy stack, berry tumble, maple butter",
+      "description": "A breakfast-sized stack of pancakes with berries and maple butter, served for slow starts and hungry mornings.",
+      "photo": "assets/menu/pancake-breakfast.jpg"
+    },
+    {
+      "id": "croissant",
+      "name": "Croissant",
+      "price": 3.0,
+      "category": "Breakfast",
+      "type": "French pastry",
+      "note": "Butter-laminated, baked before first pour",
+      "description": "A buttery, layered croissant baked before the first pour of the morning. Best while the corners still crackle.",
+      "photo": "assets/menu/croissant.jpg"
+    },
+    {
+      "id": "egg-cheese",
+      "name": "Egg & Cheese Sandwich",
+      "price": 5.5,
+      "category": "Breakfast",
+      "type": "Breakfast sandwich",
+      "note": "Soft egg, cheddar, toasted brioche",
+      "description": "Soft egg and melted cheddar tucked into toasted brioche for a warm, hand-held breakfast.",
+      "photo": "assets/menu/egg-cheese.jpg"
+    },
+    {
+      "id": "avocado-toast",
+      "name": "Avocado Toast",
+      "price": 6.5,
+      "category": "Breakfast",
+      "type": "Vegetarian toast",
+      "note": "Smashed avocado, herbs, slow chili oil",
+      "description": "Thick toast topped with smashed avocado, fresh herbs, and a slow drizzle of chilli oil.",
+      "photo": "assets/menu/avocado-toast.jpg"
+    },
+    {
+      "id": "chicken-sandwich",
+      "name": "Chicken Sandwich",
+      "price": 7.5,
+      "category": "Meals & Snacks",
+      "type": "Grilled chicken sandwich",
+      "note": "Herbed chicken, greens, lemony aioli",
+      "description": "Herbed chicken, fresh greens, and lemony aioli layered into a toasted sandwich for lunch at the table or on the move.",
+      "photo": "assets/menu/chicken-sandwich.jpg"
+    },
+    {
+      "id": "beef-burger",
+      "name": "Beef Burger",
+      "price": 9.0,
+      "category": "Meals & Snacks",
+      "type": "Smashed beef burger",
+      "note": "Smashed beef, cheddar, our sharp pickles",
+      "description": "A smashed beef patty with cheddar and our sharp pickles in a soft bun. Satisfying, direct, and best with fries.",
+      "photo": "assets/menu/beef-burger.jpg"
+    },
+    {
+      "id": "chicken-wrap",
+      "name": "Chicken Wrap",
+      "price": 7.0,
+      "category": "Meals & Snacks",
+      "type": "Grilled chicken wrap",
+      "note": "Grilled chicken, bright salad, folded warm",
+      "description": "Warmly folded grilled chicken and bright salad in a soft wrap, made for a light but proper lunch.",
+      "photo": "assets/menu/chicken-wrap.jpg"
+    },
+    {
+      "id": "club-sandwich",
+      "name": "Club Sandwich",
+      "price": 8.5,
+      "category": "Meals & Snacks",
+      "type": "Triple-decker sandwich",
+      "note": "Turkey, egg, lettuce, tomato, stacked tall",
+      "description": "A tall café classic layered with turkey, egg, lettuce, and tomato. A napkin or two is recommended.",
+      "photo": "assets/menu/club-sandwich.jpg"
+    },
+    {
+      "id": "french-fries",
+      "name": "French Fries",
+      "price": 3.5,
+      "category": "Meals & Snacks",
+      "type": "Crisp side dish",
+      "note": "Twice-cooked, salted, served straight away",
+      "description": "Twice-cooked fries, salted as they leave the basket and served straight away with a house dip.",
+      "photo": "assets/menu/french-fries.jpg"
+    },
+    {
+      "id": "chicken-nuggets",
+      "name": "Chicken Nuggets",
+      "price": 6.0,
+      "category": "Meals & Snacks",
+      "type": "Crispy chicken bites",
+      "note": "Golden chicken bites with herby dip",
+      "description": "Golden chicken bites with a herby dip, crispy at the edges and made for sharing—if you feel like it.",
+      "photo": "assets/menu/chicken-nuggets.jpg"
+    }
+  ]
+}
